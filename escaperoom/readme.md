@@ -2,7 +2,7 @@
 
 Velkommen til projektet! I skal bygge jeres eget interaktive Escape Room i HTML og JavaScript. I behøver ikke kunne programmere for at I kan få det til at virke.
 
-Først skal I prøve om I kan klare om I kan komme fri: [https://mpsteenstrup.github.io/fysik/escaperoom/index.html](https://mpsteenstrup.github.io/fysik/escaperoom/index.html)
+Først skal I prøve om I kan komme fri her: [https://mpsteenstrup.github.io/informatik_reklame/escaperoom/index.html](https://mpsteenstrup.github.io/informatik_reklame/escaperoom/index.html)
 
 Her er opskriften på, hvordan I arbejder med koden lokalt på jeres computer, så I kan se ændringer med det samme.
 
@@ -11,9 +11,9 @@ Her er opskriften på, hvordan I arbejder med koden lokalt på jeres computer, s
 1.  **Download projektet:** Download mappen fra linket: [template.zip](https://github.com/mpsteenstrup/fysik/raw/refs/heads/main/escaperoom/template.zip).
 2.  **Åbn spillet:** Højreklik på `index.html` og vælg **Åbn med...** -> **Google Chrome** (eller Edge/Safari). Nu kan I se spillet køre.
 3.  **Rediger opgaverne:** Højreklik på filen `opgaver.js` og vælg **Åbn med...**:
-    * **Windows:** Vælg **Notesblok** (Notepad).
-    * **Mac:** Vælg **TextEdit**. (Vigtigt: Tryk `Shift + Cmd + T` for at gøre teksten til "Ren tekst", ellers virker koden ikke!).
-    * **Alternativ:** Brug [vscode.dev](https://vscode.dev) i din browser og åbn mappen derfra.
+    * **Windows:** Åben **Notesblok** (Notepad).
+    * **Mac:** Åben **TextEdit**. (Vigtigt: Tryk `Cmd + ,` for at komme ind i indstillinger. I ```format``` skal I vælge ```Alm. tekst``` og i ```åben og gem``` vælg ```Vis HTML-arkiv som HTML-kode```.
+    * **Alternativ:** Brug [vscode.dev](https://vscode.dev) i din browser, Chrome virker bedst, og åbn mappen derfra.
 4.  **Se ændringer:** Hver gang I har rettet noget i `opgaver.js`, skal I **Gemme** filen (`Ctrl + S` / `Cmd + S`), gå tilbage til browseren og trykke på **Opdater** (`F5` / `Cmd + R`).
 
 ---
@@ -30,7 +30,11 @@ const levels = [
         answer: "42",        // Svaret skal stå i gåseøjne
         image: "billede1.jpg", // Filnavnet på jeres billede i mappen
         music: "lyd1.mp3",     // (Valgfrit) Filnavn på jeres baggrundsmusik
-        pdf: "bilag1.pdf"      // (Valgfrit) Filnavn på jeres PDF-dokument
+        pdf: "bilag1.pdf",     // (Valgfrit) Filnavn på jeres PDF-dokument
+        hints: [
+            "Hint 1: ",
+            "Hint 2: "
+        ]                       // (Valgfri) skriv hints ind i listen []
     },
     // Næste level herunder...
 ];
@@ -38,11 +42,10 @@ const levels = [
 
 ---
 
-## Gode råd til fysik-gåderne
+## Gode råd til gåderne
 
 * **Billeder:** Brug billeder i god kvalitet. I kan gemme små tal eller spor i hjørnerne, som spillerne skal zoome ind for at finde.
-* **Enheder:** Bestem selv om svaret skal være med eller uden enheder (f.eks. "5" eller "5 m/s"). Skriv det tydeligt i opgaven!
-* **Fysik-PDF:** I kan lave en PDF med formler, grafer eller datatabeller, som spillerne skal bruge for at regne koden ud.
+* **PDF:** I kan lave en PDF med formler, grafer eller datatabeller, som spillerne skal bruge for at regne koden ud.
 * **Lyd:** Find gratis musik og lydeffekter på **Pixabay.com**. Det giver den helt rigtige stemning!
 * **Vigtigt:** Tjek at alle filnavne er stavet præcis ens i koden og i mappen (husk at der er forskel på store og små bogstaver på GitHub, hold jer til små bogstaver!).
 ---
@@ -72,6 +75,8 @@ Guide til github
 Nu er dine filer online, men github har ikke lavet hjemmesiden endnu.
 
 Opgætning af webpage
+
+* [Video guide](https://youtu.be/R5cii9IYN4c)
 
 * Vælg "Settings" til højre, ikke helt øverst.
 * Vælg "Pages" ude til venstre.
